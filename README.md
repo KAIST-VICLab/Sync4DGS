@@ -67,7 +67,7 @@ conda activate Ex4DGS
 
 For dataset preprocessing, we follow [STG](https://github.com/oppo-us-research/SpacetimeGaussians.git).
 
-### Neural 3D Video Dataset
+### Neural 3D Video Datasets
 First, download the dataset from [here](https://github.com/facebookresearch/Neural_3D_Video). You will need colmap environment for preprocess.
 To setup dataset preprocessing environment, run scrips:
 ```shell
