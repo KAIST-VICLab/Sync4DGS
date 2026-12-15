@@ -79,7 +79,7 @@ To preprocess dataset, run script:
 ./scripts/preprocess_all_n3v.sh <path to dataset>
 ```
 
-### Technicolor dataset
+### Technicolor datasets
 Download the dataset from [here](https://www.interdigital.com/data_sets/light-field-dataset).
 To setup dataset preprocessing environment, run scrips:
 
