@@ -28,7 +28,7 @@
 
 ### Environment Setup
 
-Clone the source code of this repo
+Clone the source code of this repo.
 ```shell
 mkdir sync4dgs
 cd sync4dgs
