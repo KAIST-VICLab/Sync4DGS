@@ -102,3 +102,6 @@ Run command:
 ```shell
 python render.py --model_path <path to trained model>  --source_path <path to dataset> --skip_train --iteration <trained iter>
 ```
+
+
+## hyunseo
